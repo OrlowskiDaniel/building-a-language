@@ -1,6 +1,10 @@
-# building-a-language
+# building-a-language: Gorol
 
-Designing a small programming language and writing the program that runs it, as a learning project.
+Designing a small programming language and writing the program that runs it, as a learning project. The language is called **Gorol** (scripts use `.gorol`).
+
+```sh
+dotnet run --project src/Gorol
+```
 
 - **Phase 1:** a tree-walking interpreter in C#
 - **Phase 2:** a bytecode virtual machine in C (or compiling to .NET IL)
